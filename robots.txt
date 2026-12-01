@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fvlpestcontrol.com/sitemap.xml
